@@ -1,6 +1,6 @@
 # CSE 310 - Sprint Time Log
 
-Name: Rychen Joes
+Name: Rychen Jones
 
 Sprint #: 5
 
