@@ -19,7 +19,9 @@
         android:appComponentFactory="androidx.core.app.CoreComponentFactory"
         android:debuggable="true"
         android:extractNativeLibs="false"
+        android:icon="@drawable/decide_logo"
         android:label="@string/app_name"
+        android:roundIcon="@drawable/decide_logo"
         android:supportsRtl="true"
         android:testOnly="true"
         android:theme="@style/Theme.Decide" >

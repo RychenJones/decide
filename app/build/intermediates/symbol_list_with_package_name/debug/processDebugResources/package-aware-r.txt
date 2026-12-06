@@ -46,6 +46,7 @@ dimen notification_small_icon_size_as_large
 dimen notification_subtext_size
 dimen notification_top_pad
 dimen notification_top_pad_large_text
+drawable decide_logo
 drawable ic_call_answer
 drawable ic_call_answer_low
 drawable ic_call_answer_video
@@ -180,6 +181,7 @@ string close_sheet
 string conclusion_title
 string cons_entry_title
 string cons_title
+string decide_logo_description
 string decision_title_label
 string decision_title_prompt
 string default_error_message

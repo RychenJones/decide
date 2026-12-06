@@ -38,10 +38,10 @@ The expected minimum amount of time each Sprint for each category is as follows:
 | 11/24/26 | 3:40     | IM     | Added pro/con functionality and conclusinon| 20          |
 | 11/25/26 | 10:40    | IM     | Back/reset buttons, decision list, readme. | 70          |
 | 11/26/26 | 10:40    | IM     | 4 color thems, delete for decision and p/c.| 60          |
-|          |          |        |                                            |             |
-|          |          |        |                                            |             |
-|          |          |        |                                            |             |
-|          |          |        |                                            |             |
+| 11/30/26 | 10:15    | MTG    | Team work day. Fixed env variable problem. | 60          |
+| 11/30/26 | 8:50     | IM     | Started to add persistant storage.         | 30          |
+| 12/4/26  | 8:55     | TP     | Added date ideas to cloud and some photos. | 60          |
+| 12/5/26  | 7:50     | IM     |                                            |             |
 |          |          |        |                                            |             |
 |          |          |        |                                            |             |
 
@@ -51,7 +51,7 @@ _Note: Add more rows as needed._
 
 |Categroy                       |Total Time (Hours:Minutes)|
 |-------------------------------|:------------------------:|
-|IM - Individual Module         | 5:00/10                  |
-|TP - Team Project              | 3:00/4                   |
-|MTG - Class Meetings           | 2:00/4                   |
-|**TOTAL**                      | 10:00/18                  |
+|IM - Individual Module         | 5:30/10                  |
+|TP - Team Project              | 4:00/4                   |
+|MTG - Class Meetings           | 3:00/4                   |
+|**TOTAL**                      | 12:30/18                 |

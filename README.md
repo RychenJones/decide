@@ -1,14 +1,3 @@
-# Steps
-
-* create a visual display
-* create the forms
-* create a display for pros and cons
-* create a 1-10 weighting for each pro and con
-* display the overall equation and suggest action
-* provide a reset button at any time
-
-
- 
 # Decide
 Decide is an Android application built in Kotlin that helps users organize their thoughts when 
 facing difficult decisions.
@@ -53,19 +42,18 @@ I found these websites useful in developing this software:
 The following items I plan to fix, improve, and/or add to this project in the future:
 
 * [ ] Save decisions permanently across app restarts
-* [x] Allow users to edit and delete saved decisions
-* [ ] Allow users to edit and delete individual pros and cons
-* [ ] Add charts or graphs to visualize pros and cons
-* [x] Add dark mode and accessibility improvements
-* [ ] Add decision sharing and export options
-* [ ] Add more automated tests
-* [ ] Add undo for recently added items
-* [ ] Display the score equation and difference
-* [ ] Add notes to each decision
-* [ ] Add categories or tags for decisions
-* [ ] Support neutral or customizable recommendation thresholds
-* [ ] Add search for saved decisions
+* [ ] Add automated unit and UI tests
+* [ ] Allow users to edit saved decisions
+* [ ] Allow users to edit individual pros and cons
 * [ ] Add confirmation before resetting a decision
+* [ ] Display the score equation and difference
+* [ ] Add search for saved decisions
 * [ ] Add decision history and timestamps
+* [ ] Add notes to each decision
+* [ ] Support neutral or customizable recommendation thresholds
 * [ ] Add customizable scoring weights
+* [ ] Add undo for recently added items
+* [ ] Add decision sharing and export options
+* [ ] Add categories or tags for decisions
+* [ ] Add charts or graphs to visualize pros and cons
 * [ ] Add onboarding and help text

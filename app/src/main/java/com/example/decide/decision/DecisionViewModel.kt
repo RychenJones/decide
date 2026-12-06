@@ -1,6 +1,7 @@
 package com.example.decide.decision
 
 import androidx.lifecycle.ViewModel
+import androidx.lifecycle.ViewModelProvider
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -31,8 +32,15 @@ data class DecisionUiState(
         }
 }
 
-class DecisionViewModel : ViewModel() {
-    private val _uiState = MutableStateFlow(DecisionUiState())
+class DecisionViewModel(
+    initialDecision: Decision = Decision(""),
+) : ViewModel() {
+    private val _uiState = MutableStateFlow(
+        DecisionUiState(
+            pros = initialDecision.pros,
+            cons = initialDecision.cons,
+        ),
+    )
     val uiState: StateFlow<DecisionUiState> = _uiState.asStateFlow()
 
     fun addPro(text: String, significance: Int) {
@@ -75,5 +83,15 @@ class DecisionViewModel : ViewModel() {
                 .replaceFirstChar { character -> character.titlecase() },
             significance = significance.coerceIn(1, 10),
         )
+    }
+
+    companion object {
+        fun factory(initialDecision: Decision): ViewModelProvider.Factory =
+            object : ViewModelProvider.Factory {
+                @Suppress("UNCHECKED_CAST")
+                override fun <T : ViewModel> create(modelClass: Class<T>): T {
+                    return DecisionViewModel(initialDecision) as T
+                }
+            }
     }
 }

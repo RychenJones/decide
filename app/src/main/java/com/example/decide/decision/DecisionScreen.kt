@@ -27,6 +27,7 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -42,10 +43,25 @@ import com.example.decide.R
 @Composable
 fun ShowDecisionScreen(
     title: String,
+    initialDecision: Decision = Decision(title),
     onBack: () -> Unit,
-    viewModel: DecisionViewModel = viewModel(key = title),
+    onDecisionChanged: (Decision) -> Unit = {},
+    viewModel: DecisionViewModel = viewModel(
+        key = title,
+        factory = DecisionViewModel.factory(initialDecision),
+    ),
 ) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+
+    LaunchedEffect(title, uiState) {
+        onDecisionChanged(
+            Decision(
+                title = title,
+                pros = uiState.pros,
+                cons = uiState.cons,
+            ),
+        )
+    }
 
     var proText by rememberSaveable { mutableStateOf("") }
     var conText by rememberSaveable { mutableStateOf("") }
