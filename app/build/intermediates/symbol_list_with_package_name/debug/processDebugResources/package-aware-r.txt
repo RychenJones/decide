@@ -181,6 +181,7 @@ string close_sheet
 string conclusion_title
 string cons_entry_title
 string cons_title
+string create_decision_button
 string decide_logo_description
 string decision_title_label
 string decision_title_prompt

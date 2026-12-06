@@ -4,6 +4,7 @@
     <string name="decide_logo_description">Decide logo</string>
     <string name="decision_title_prompt">What are you deciding?</string>
     <string name="decision_title_label">Decision title</string>
+    <string name="create_decision_button">Evaluate decision</string>
     <string name="theme_button">Theme: %1$s</string>
     <string name="theme_light">Light</string>
     <string name="theme_dark">Dark</string>

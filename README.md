@@ -41,7 +41,6 @@ I found these websites useful in developing this software:
 
 The following items I plan to fix, improve, and/or add to this project in the future:
 
-* [ ] Save decisions permanently across app restarts
 * [ ] Add automated unit and UI tests
 * [ ] Allow users to edit saved decisions
 * [ ] Allow users to edit individual pros and cons

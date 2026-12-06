@@ -41,8 +41,8 @@ The expected minimum amount of time each Sprint for each category is as follows:
 | 11/30/26 | 10:15    | MTG    | Team work day. Fixed env variable problem. | 60          |
 | 11/30/26 | 8:50     | IM     | Started to add persistant storage.         | 30          |
 | 12/4/26  | 8:55     | TP     | Added date ideas to cloud and some photos. | 60          |
-| 12/5/26  | 7:50     | IM     |                                            |             |
-|          |          |        |                                            |             |
+| 12/5/26  | 7:50     | IM     | Added an app icon and a hompage logo.      | 25          |
+| 12/5/26  | 8:55     | IM     |                                            |             |
 |          |          |        |                                            |             |
 
 _Note: Add more rows as needed._
@@ -51,7 +51,7 @@ _Note: Add more rows as needed._
 
 |Categroy                       |Total Time (Hours:Minutes)|
 |-------------------------------|:------------------------:|
-|IM - Individual Module         | 5:30/10                  |
+|IM - Individual Module         | 5:55/10                  |
 |TP - Team Project              | 4:00/4                   |
 |MTG - Class Meetings           | 3:00/4                   |
-|**TOTAL**                      | 12:30/18                 |
+|**TOTAL**                      | 12:55/18                 |

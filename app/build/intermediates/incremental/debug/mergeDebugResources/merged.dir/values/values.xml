@@ -114,6 +114,7 @@
     <string name="conclusion_title">Conclusion</string>
     <string name="cons_entry_title">Add a con</string>
     <string name="cons_title">Cons</string>
+    <string name="create_decision_button">Evaluate decision</string>
     <string name="decide_logo_description">Decide logo</string>
     <string name="decision_title_label">Decision title</string>
     <string name="decision_title_prompt">What are you deciding?</string>
