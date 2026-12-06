@@ -43,7 +43,6 @@ The expected minimum amount of time each Sprint for each category is as follows:
 | 12/4/26  | 8:55     | TP     | Added date ideas to cloud and some photos. | 60          |
 | 12/5/26  | 7:50     | IM     | Added an app icon and a hompage logo.      | 25          |
 | 12/5/26  | 8:55     | IM     | Recorded video and worked submission.      | 40          |
-|          |          |        |                                            |             |
 
 _Note: Add more rows as needed._
 
